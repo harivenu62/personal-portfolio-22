@@ -1,6 +1,15 @@
-# Hariharan Venugopal — Personal Portfolio
+# Hariharan Venugopal — Executive Portfolio
 
-A responsive, static personal website for Hariharan Venugopal, focused on AML and financial crime compliance, UAE regulatory work, audit and advisory delivery, and RegTech interests.
+A responsive, executive-style personal portfolio for AML and Financial Crime Compliance.
+
+## Assets to add before sharing
+
+The website is prepared for these personal assets:
+
+- **Profile photograph:** `assets/images/profile-photo.jpg`
+- **Downloadable CV:** `assets/Hariharan-Venugopal-CV.pdf`
+
+Create the `assets/images` folder if it does not exist. Use a professional headshot in JPG format. Add your latest approved CV as a PDF using the exact filename above. Until these files are added, the portrait area displays a designed placeholder and the CV link will not have a file to download.
 
 ## Preview locally
 
@@ -14,18 +23,19 @@ Then open <http://localhost:8000>.
 
 ## Publish with GitHub Pages
 
-1. Push the project files to a GitHub repository.
+1. Push the project files to the repository.
 2. Open **Settings → Pages**.
 3. Under **Build and deployment**, select **Deploy from a branch**.
-4. Select `main` and `/ (root)`, then save.
-5. GitHub will display the published site URL when deployment is ready.
+4. Select `main` and `/(root)`, then save.
 
 ## Site structure
 
-- `index.html` — profile, services, professional experience, expertise, regulatory focus and contact details.
-- `assets/css/styles.css` — responsive design and styles.
+- `index.html` — profile, capabilities, career experience, regulatory focus, projects and contact.
+- `assets/css/styles.css` — responsive executive visual system.
 - `assets/js/main.js` — mobile navigation and footer year.
+- `assets/images/profile-photo.jpg` — personal portrait (to be supplied).
+- `assets/Hariharan-Venugopal-CV.pdf` — downloadable CV (to be supplied).
 
-## Before publishing
+## Accuracy note
 
-Please verify role titles, dates, employer naming, email address and LinkedIn URL against your latest approved CV. CAMS is listed as in progress. No private CV file or personal phone number is published.
+Please verify role titles, dates, employer naming, contact details and all claims against your latest approved CV before sharing the site for formal recruitment. Project descriptions are intentionally framed as personal exploration, research or prototyping rather than production deployments.
