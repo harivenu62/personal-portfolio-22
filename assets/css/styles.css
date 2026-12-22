@@ -148,3 +148,29 @@ img{max-width:100%}
 @media(max-width:760px){.wrap{width:calc(100% - 40px)}.nav{height:70px}.nav-toggle{display:block}.nav-links{display:none;position:absolute;top:70px;left:0;right:0;padding:14px 20px 20px;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 16px 25px rgba(16,29,44,.1);gap:0;align-items:stretch}.nav-links.open{display:flex;flex-direction:column}.nav-links a{padding:12px 8px}.nav-links .nav-contact{text-align:center;margin-top:7px}.hero-grid{grid-template-columns:1fr;gap:34px;min-height:0;padding-top:48px;padding-bottom:38px}.hero-copy{max-width:none}.hero h1{max-width:620px;font-size:clamp(37px,9vw,52px)}.hero-intro{font-size:14px}.hero-visual{justify-self:center;max-width:420px;width:100%;padding:0 10px 10px 0}.portrait-frame{max-height:none;aspect-ratio:4/5}.portrait-side-note{right:-3px;bottom:24px}.hero-ribbon .wrap{justify-content:center;flex-wrap:wrap;gap:8px 13px;font-size:8px}.section{padding-top:66px;padding-bottom:66px}.section-label{margin-bottom:27px}.about-grid,.section-heading,.regulatory-grid,.contact-grid{grid-template-columns:1fr;gap:24px}.section-title{font-size:32px}.about-body .lead{font-size:16px}.metrics-grid{grid-template-columns:repeat(2,1fr);gap:19px;padding:24px 0}.metrics-grid>div{padding:0 10px;border:0}.metrics-grid>div:first-child{padding-left:10px}.metrics-grid strong{font-size:21px}.service-grid,.projects-section .project-grid{grid-template-columns:1fr}.service-card{min-height:auto}.capability-panel{grid-template-columns:1fr;gap:17px;padding:22px}.timeline{margin:30px 0 0 17px}.timeline:before{left:-15px}.timeline-item:before{left:-20px}.timeline-date{position:static;width:auto;text-align:left;display:flex;flex-direction:row;gap:12px}.timeline-content h3{font-size:16px}.experience-note{margin-left:0}.regulatory-list{padding-top:0}.regulatory-list article{grid-template-columns:45px 1fr;gap:12px}.contact-section{padding:62px 0}.footer-inner{flex-wrap:wrap;justify-content:center;text-align:center;gap:8px 18px}}
 @media(max-width:420px){.wrap{width:calc(100% - 32px)}.brand-name{font-size:11px}.brand-name small{font-size:7px}.hero h1{font-size:37px}.hero-role{font-size:9px;letter-spacing:.08em}.hero-actions .btn{width:100%}.hero-meta{gap:14px}.portrait-caption{left:10px;right:10px;bottom:10px;padding:10px}.portrait-caption span{font-size:7px}.portrait-side-note{right:-2px;bottom:18px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* Thought-leadership and personal-brand modules */
+.nav-links a[aria-current="location"]{color:#2f6f9f}
+.btn-text{padding-inline:8px;color:#285e87;background:transparent}
+.btn-text:hover{background:#e6eef5}
+.credential-strip{display:flex;flex-wrap:wrap;gap:25px;margin-top:27px;padding-top:20px;border-top:1px solid #e2e9ef}
+.credential-strip div{display:flex;flex-direction:column;gap:2px}
+.credential-strip strong{color:#1e496d;font:800 14px var(--display)}
+.credential-strip span{color:#718295;font-size:10px}
+.insights-section{background:#f5f8fa}
+.insight-intro{max-width:760px;margin:-10px 0 28px;color:#617488;font-size:14px;line-height:1.85}
+.insight-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.insight-card{display:flex;flex-direction:column;align-items:flex-start;min-height:220px;padding:23px;border:1px solid #dce6ed;border-radius:3px;background:#fff;box-shadow:0 5px 18px rgba(27,55,81,.025)}
+.insight-category{color:#3977a5;font-size:9px;font-weight:800;letter-spacing:.11em}
+.insight-card h3{margin:17px 0 9px;color:#193a58;font:800 16px/1.4 var(--display)}
+.insight-card p{margin:0;color:#697d8f;font-size:12px;line-height:1.8}
+.insight-status{display:inline-block;margin-top:auto;padding-top:16px;color:#8293a1;font-size:8px;font-weight:800;letter-spacing:.12em}
+.newsletter-panel{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-top:20px;padding:26px 28px;background:#183653;border-radius:3px;color:#fff}
+.newsletter-panel h3{margin:7px 0 4px;color:#fff;font:800 24px var(--display)}
+.newsletter-panel p{margin:0;color:#c2d1de;font-size:12px}
+.newsletter-panel .insight-category{color:#a9cce8}
+.btn-light{flex:none;background:#fff;color:#193a58}
+.btn-light:hover{background:#e8f0f6}
+.site-disclaimer{padding:15px 0;background:#f4f7f9;border-top:1px solid #e3eaf0;color:#718394;font-size:10px}
+@media(max-width:900px){.insight-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:760px){.insight-grid{grid-template-columns:1fr}.newsletter-panel{align-items:flex-start;flex-direction:column;padding:23px}.credential-strip{gap:18px}.btn-text{padding-inline:0}}
