@@ -1,4 +1,3 @@
-/* Premium 2027 consulting portfolio — consolidated design system */
 :root{--navy:#17324d;--navy-deep:#10263b;--blue:#2d6f9f;--blue-bright:#347eaf;--ink:#24384b;--muted:#5f7284;--muted-light:#8292a0;--line:#dce5ec;--paper:#fff;--wash:#f3f6f9;--wash-blue:#eaf0f5;--display:'Manrope',sans-serif;--body:'DM Sans',sans-serif}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:92px}
